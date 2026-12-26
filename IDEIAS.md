@@ -1,4 +1,6 @@
-Foto de recibo
-backup a cada salvamento
-3 idiomas
-botão de tema
+# Ideias
+
+- Foto do recibo
+- Backup ao salvar
+- Português, inglês e japonês
+- Botão para trocar o tema
