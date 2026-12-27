@@ -2,5 +2,11 @@
   "metadata": {
     "title": "",
     "description": ""
+  },
+
+  "home": {
+    "greetings": "",
+    "description": "",
+    "save": ""
   }
 }

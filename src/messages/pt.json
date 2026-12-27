@@ -2,5 +2,11 @@
   "metadata": {
     "title": "Kakeibo",
     "description": "Controle de gastos pessoal, com os dados só no seu aparelho."
+  },
+
+  "home": {
+    "greetings": "Olá, Kakeibo",
+    "description": "Seu controle de gastos",
+    "save": "Salvar"
   }
 }
