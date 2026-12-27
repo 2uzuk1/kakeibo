@@ -4,7 +4,10 @@ export default function Home() {
       <div className="flex flex-col border rounded-2xl gap-2 p-4 border-border bg-card w-full max-w-2xl text-center">
         <h1 className="text-primary text-2xl font-bold">Olá, Kakeibo</h1>
         <p className="text-muted-foreground">Seu controle de gastos</p>
-        <button className="rounded-lg bg-primary px-4 py-2 text-primary-foreground">
+        <button
+          type="button"
+          className="rounded-lg bg-primary px-4 py-3 text-primary-foreground"
+        >
           Salvar
         </button>
       </div>
