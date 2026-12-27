@@ -2,7 +2,7 @@
 
 import { NextIntlClientProvider } from "next-intl";
 import pt from "@/messages/pt.json";
-import { defaultLocale } from "@/i18n/config";
+import { defaultLocale, timeZone } from "@/i18n/config";
 
 type Props = {
   children: React.ReactNode;
@@ -10,7 +10,11 @@ type Props = {
 
 export function LocaleProvider({ children }: Props) {
   return (
-    <NextIntlClientProvider locale={defaultLocale} messages={pt}>
+    <NextIntlClientProvider
+      locale={defaultLocale}
+      messages={pt}
+      timeZone={timeZone}
+    >
       {children}
     </NextIntlClientProvider>
   );

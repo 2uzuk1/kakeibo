@@ -1,3 +1,5 @@
+export const timeZone = "Asia/Tokyo";
+
 export const locales = ["pt", "en", "ja"] as const;
 
 export type Locale = (typeof locales)[number];
