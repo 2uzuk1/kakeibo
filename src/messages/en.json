@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "title": "",
-    "description": ""
+    "title": "Kakeibo",
+    "description": "Personal expense tracker that keeps your data only on your device."
   },
 
   "home": {
-    "greetings": "",
-    "description": "",
-    "save": ""
+    "greetings": "Hello, Kakeibo",
+    "description": "Your expense tracker",
+    "save": "Save"
   }
 }

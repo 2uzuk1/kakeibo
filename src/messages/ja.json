@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "title": "",
-    "description": ""
+    "title": "Kakeibo",
+    "description": "個人用の支出管理アプリ。データはお使いの端末だけに保存されます。"
   },
 
   "home": {
-    "greetings": "",
-    "description": "",
-    "save": ""
+    "greetings": "こんにちは、Kakeibo",
+    "description": "あなたの家計簿",
+    "save": "保存"
   }
 }
