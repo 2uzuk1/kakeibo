@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { Button } from "@/components/ui/button";
 import { LanguageSwitch } from "@/components/LanguageSwitch";
 
 export default function Home() {
@@ -12,12 +13,7 @@ export default function Home() {
         <LanguageSwitch />
         <h1 className="text-primary text-4xl font-heading">{t("greetings")}</h1>
         <p className="text-muted-foreground">{t("description")}</p>
-        <button
-          type="button"
-          className="bg-primary px-4 py-3 text-primary-foreground"
-        >
-          {t("save")}
-        </button>
+        <Button>{t("save")}</Button>
       </div>
     </main>
   );
