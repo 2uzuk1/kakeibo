@@ -4,7 +4,7 @@ import { saveLocale } from "@/i18n/localeStorage";
 
 export function LanguageSwitch() {
   return (
-    <div className="flex border border-border justify-center gap-2 max-w-md">
+    <div className="flex border border-border justify-center text-center gap-2 w-full">
       <button type="button" onClick={() => saveLocale("pt")}>
         Português
       </button>
