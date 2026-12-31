@@ -16,6 +16,7 @@ export function readDefaultLocale(): Locale {
 
 export function saveLocale(locale: Locale): void {
   localStorage.setItem(localeStorageKey, locale);
+  window.dispatchEvent(new StorageEvent("storage"));
 }
 
 export function subscribeToLocale(callback: () => void) {
