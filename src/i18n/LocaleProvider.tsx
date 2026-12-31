@@ -5,7 +5,7 @@ import pt from "@/messages/pt.json";
 import ja from "@/messages/ja.json";
 import en from "@/messages/en.json";
 import { timeZone, type Locale } from "@/i18n/config";
-import { useSyncExternalStore } from "react";
+import { useSyncExternalStore, useEffect } from "react";
 import {
   readLocale,
   readDefaultLocale,
@@ -24,6 +24,10 @@ export function LocaleProvider({ children }: Props) {
     readLocale,
     readDefaultLocale,
   );
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
 
   return (
     <NextIntlClientProvider
