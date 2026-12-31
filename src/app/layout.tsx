@@ -1,18 +1,20 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { IBM_Plex_Sans_JP, Yuji_Boku } from "next/font/google";
 import "./globals.css";
 import { defaultLocale } from "@/i18n/config";
 import pt from "@/messages/pt.json";
 import { LocaleProvider } from "@/i18n/LocaleProvider";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const yujiBoku = Yuji_Boku({
+  variable: "--font-yuji-boku",
+  weight: "400",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const plexSans = IBM_Plex_Sans_JP({
+  variable: "--font-plex-sans",
+  weight: ["400", "600"],
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -24,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang={defaultLocale}
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${yujiBoku.variable} ${plexSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <LocaleProvider>{children}</LocaleProvider>
