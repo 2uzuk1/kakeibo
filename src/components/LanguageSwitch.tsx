@@ -1,19 +1,42 @@
 "use client";
 
 import { saveLocale } from "@/i18n/localeStorage";
+import { Button } from "@/components/ui/button";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuTrigger,
+  DropdownMenuRadioGroup,
+  DropdownMenuRadioItem,
+} from "@/components/ui/dropdown-menu";
+import { Globe } from "lucide-react";
+import { useLocale } from "next-intl";
 
 export function LanguageSwitch() {
+  const locale = useLocale();
+
   return (
-    <div className="flex border border-border justify-center text-center gap-2 w-full">
-      <button type="button" onClick={() => saveLocale("pt")}>
-        Português
-      </button>
-      <button type="button" onClick={() => saveLocale("en")}>
-        English
-      </button>
-      <button type="button" onClick={() => saveLocale("ja")}>
-        日本語
-      </button>
-    </div>
+    <DropdownMenu>
+      <DropdownMenuTrigger
+        className="size-13"
+        render={<Button variant="ghost" size="icon" />}
+      >
+        <Globe className="size-5" />
+      </DropdownMenuTrigger>
+
+      <DropdownMenuContent>
+        <DropdownMenuRadioGroup value={locale}>
+          <DropdownMenuRadioItem value="pt" onClick={() => saveLocale("pt")}>
+            Português
+          </DropdownMenuRadioItem>
+          <DropdownMenuRadioItem value="en" onClick={() => saveLocale("en")}>
+            English
+          </DropdownMenuRadioItem>
+          <DropdownMenuRadioItem value="ja" onClick={() => saveLocale("ja")}>
+            日本語
+          </DropdownMenuRadioItem>
+        </DropdownMenuRadioGroup>
+      </DropdownMenuContent>
+    </DropdownMenu>
   );
 }
