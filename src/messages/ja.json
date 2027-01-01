@@ -5,8 +5,10 @@
   },
 
   "home": {
+    "title": "Kakeibo",
     "greetings": "こんにちは、Kakeibo",
     "description": "あなたの家計簿",
-    "save": "保存"
+    "newExpense": "支出を追加",
+    "monthTotal": "今月の支出"
   }
 }

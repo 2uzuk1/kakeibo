@@ -5,8 +5,10 @@
   },
 
   "home": {
+    "title": "Kakeibo",
     "greetings": "Olá, Kakeibo",
     "description": "Seu controle de gastos",
-    "save": "Salvar"
+    "newExpense": "Novo gasto",
+    "monthTotal": "Gastos do mês"
   }
 }

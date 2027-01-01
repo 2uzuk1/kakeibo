@@ -5,8 +5,10 @@
   },
 
   "home": {
+    "title": "Kakeibo",
     "greetings": "Hello, Kakeibo",
     "description": "Your expense tracker",
-    "save": "Save"
+    "newExpense": "New expense",
+    "monthTotal": "Spent this month"
   }
 }
