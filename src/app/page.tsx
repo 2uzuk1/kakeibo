@@ -24,7 +24,7 @@ export default function Home() {
       <section className="grid grid-cols-[1fr_4rem] border-b pr-4">
         <div className="flex min-h-36 flex-col justify-end bg-background p-4">
           <h2 className="text-muted-foreground">{t("monthTotal")}</h2>
-          <p className="text-4xl font-semibold">¥{format.number(48250)}</p>
+          <p className="text-4xl font-semibold">¥{format.number(0)}</p>
         </div>
         <KakeiboSeal />
       </section>
