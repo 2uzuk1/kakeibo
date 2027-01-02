@@ -10,16 +10,18 @@ import {
   DropdownMenuRadioItem,
 } from "@/components/ui/dropdown-menu";
 import { Globe } from "lucide-react";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 export function LanguageSwitch() {
+  const t = useTranslations("languageSwitch");
   const locale = useLocale();
 
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
-        className="size-13"
+        className="h-16 w-13 border-0"
         render={<Button variant="ghost" size="icon" />}
+        aria-label={t("label")}
       >
         <Globe className="size-5" />
       </DropdownMenuTrigger>

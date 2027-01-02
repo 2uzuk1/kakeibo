@@ -10,5 +10,9 @@
     "description": "Seu controle de gastos",
     "newExpense": "Novo gasto",
     "monthTotal": "Gastos do mês"
+  },
+
+  "languageSwitch": {
+    "label": "Trocar idioma"
   }
 }

@@ -10,5 +10,9 @@
     "description": "Your expense tracker",
     "newExpense": "New expense",
     "monthTotal": "Spent this month"
+  },
+
+  "languageSwitch": {
+    "label": "Change language"
   }
 }
